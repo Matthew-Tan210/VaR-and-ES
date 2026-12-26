@@ -1,6 +1,6 @@
-# Portfolio-Management
-Introduction to Risk Management
-#In this repository, I experiemnt with ideas of VaR and ES in accordance to the Basel framework 
+# Risk-Management Exploration
+
+#In this repository, I experiment with ideas of VaR and ES in accordance to the Basel framework 
 
 # Tail Risk in Bitcoin, the S&P 500 and Gold
 
