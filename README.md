@@ -17,8 +17,6 @@ A market-risk study of Bitcoin (BTC-USD), the S&P 500 (SPY) and gold (GLD) from 
 - **RQ1: daily data did not improve calibration.** Both routes passed the Kupiec test at every level for every asset, and breach counts differed by at most [3] out of about 150 forecasts. The simpler weekly route is used for the portfolio.
 - **RQ2:** the lowest-tail-risk mixes reaching [15]% a year hold about **[X]% Bitcoin, [Y]% S&P 500 and [Z]% gold**, with a 2-week 97.5% ES of about **[ES]%**, compared with **[ES]%** for 100% S&P 500 and **[ES]%** for 100% Bitcoin.
 
-![Return vs tail risk](figures/es_vs_return.png)
-
 ## Data
 
 | | Weekly | Daily |
