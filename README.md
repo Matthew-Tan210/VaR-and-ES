@@ -1,6 +1,3 @@
-# Risk-Management Exploration
-Here, I experiment with ideas of VaR and ES in accordance with the Basel framework.
-
 # Tail Risk in Bitcoin, the S&P 500 and Gold
 
 A market-risk project using Value at Risk (VaR), Expected Shortfall (ES), Kupiec backtesting and a portfolio grid search to measure and manage the tail risk of Bitcoin, the S&P 500 and gold.
@@ -205,8 +202,6 @@ btc-sp500-gold-risk/
 ├── figures/
 │   └── es_vs_return.png
 ├── results/
-│   ├── var_es_methods.csv
-│   ├── confidence_intervals.csv
 │   ├── kupiec.csv
 │   ├── grid_2week.csv
 │   └── grid_4week.csv
